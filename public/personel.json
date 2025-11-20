@@ -1,0 +1,1159 @@
+[
+  {
+    "bolum": "Makine Mühendisliği",
+    "akademik_kadro": [
+      {
+        "ad_soyad": "Ömer EYERCİOĞLU",
+        "unvan": "Prof. Dr.",
+        "telefon": "(0342) 317 25 45",
+        "e_posta": "eyercioglu@gantep.edu.tr",
+        "ilgi_alani": "Mühendislik Temel Alanı, Makine Mühendisliği, Üretim Teknolojileri, Sonlu Elemanlar Analizi, Makine Tasarımı ve Makine Elemanları",
+        "sektorel_isbirligi": "Malzeme, imalat, eklemeli imalat, kalıpçılık, yüzey işleme, dişliler, metal şekillendirme"
+      },
+      {
+        "ad_soyad": "Nihat YILDIRIM",
+        "unvan": "Prof. Dr.",
+        "telefon": "(0342) 317 25 31",
+        "e_posta": "nyildir@gantep.edu.tr",
+        "ilgi_alani": "Mühendislik Temel Alanı, Makine Mühendisliği, Makine Tasarımı ve Makine Elemanları, Taşıt Tekniği ve Dinamiği, Hava-Uzay Araçları Tasarımı ve Malzemesi",
+        "sektorel_isbirligi": "Yapay zeka uygulamaları, kalite kontrol, yazılım geliştirme, makina tasarımı, tarım makinaları, gıda makinaları, özel dişli tasarımı"
+      },
+      {
+        "ad_soyad": "Necip Fazıl YILMAZ",
+        "unvan": "Prof. Dr.",
+        "telefon": "(342) 317 15 94",
+        "e_posta": "nfyilmaz@gantep.edu.tr",
+        "ilgi_alani": "Mühendislik Temel Alanı, Makine Mühendisliği, Üretim Teknolojileri, Malzeme Tasarım ve Davranışları, Eklemeli İmalat",
+        "sektorel_isbirligi": "Makina tasarım ve imalat"
+      },
+      {
+        "ad_soyad": "Ali Tolga BOZDANA",
+        "unvan": "Prof. Dr.",
+        "telefon": "(0342) 317 25 80",
+        "e_posta": "bozdana@gantep.edu.tr",
+        "ilgi_alani": "Mühendislik Temel Alanı, Makine Mühendisliği, Üretim Teknolojileri, Malzeme Tasarım ve Davranışları, Bilgisayar Destekli Tasarım ve Üretim",
+        "sektorel_isbirligi": "Bilgisayar Destekli Tasarım ve Üretim, Üretim Teknolojileri, Malzeme Tasarım ve Davranışları, Yapay Zeka Uygulamaları, Metroloji ve Kalite Kontrol"
+      },
+      {
+        "ad_soyad": "Abdullah AKPOLAT",
+        "unvan": "Doç. Dr.",
+        "telefon": "(0342) 317 25 22",
+        "e_posta": "akpolat@gantep.edu.tr",
+        "ilgi_alani": "Mühendislik Temel Alanı, Makine Mühendisliği, Makine Tasarımı ve Makine Elemanları",
+        "sektorel_isbirligi": "Makine Elemanları Tasarımı, Sonlu Elemanlarla Analiz ve Malzeme"
+      },
+      {
+        "ad_soyad": "Hakan ÇANDAR",
+        "unvan": "Dr. Öğr. Üyesi",
+        "telefon": "(0342) 317 15 84",
+        "e_posta": "candar@gantep.edu.tr",
+        "ilgi_alani": "Mühendislik Temel Alanı, Makine Mühendisliği",
+        "sektorel_isbirligi": "3D optik profilometre (beyaz ışık interferometresi) ile yüzey topografyası ve pürüzlülük ölçümü, Aşındırıcılı su jeti ile kesme işlemi, Aşındırıcı akışkanla yüzey parlatma"
+      },
+      {
+        "ad_soyad": "Sadık OLGUNER",
+        "unvan": "Dr. Öğr. Üyesi",
+        "telefon": "(0342) 317 25 29",
+        "e_posta": "olguner@gantep.edu.tr",
+        "ilgi_alani": "Mühendislik Temel Alanı, Makine Mühendisliği, Üretim Teknolojileri, Makine Tasarımı ve Makine Elemanları",
+        "sektorel_isbirligi": "Makine imalat, İleri imalat teknolojileri, Termoplastik malzemeler, Optimizasyon"
+      },
+      {
+        "ad_soyad": "Mahmut Furkan KALKAN",
+        "unvan": "Arş. Gör. Dr.",
+        "telefon": "(0342) 317 25 27",
+        "e_posta": "mfkalkan@gantep.edu.tr",
+        "ilgi_alani": "Mühendislik Temel Alanı, Makine Mühendisliği, Malzeme Tasarım ve Davranışları, Kaynak Teknolojileri, Makine Tasarımı ve Makine Elemanları",
+        "sektorel_isbirligi": "İmalat teknolojileri, Kaynak metalurjisi, Yapay zeka ve görüntü işleme uygulamaları"
+      },
+      {
+        "ad_soyad": "Mehmet Ali AKELOĞLU",
+        "unvan": "Arş. Gör.",
+        "telefon": "(0342) 317 25 36",
+        "e_posta": "makeloglu@gantep.edu.tr",
+        "ilgi_alani": "Mühendislik Temel Alanı, Makine Mühendisliği, Malzeme Tasarım ve Davranışları, Üretim Teknolojileri, Ürün Tasarımı",
+        "sektorel_isbirligi": "Malzeme Tasarım ve Davranışları, Ürün Tasarımı, Eklemeli İmalat, Üretim Teknolojileri, Yüzey İşlemleri"
+      },
+      {
+        "ad_soyad": "Ahmet ERKLİĞ",
+        "unvan": "Prof. Dr.",
+        "telefon": "(0342) 317 25 75",
+        "e_posta": "erklig@gantep.edu.tr",
+        "ilgi_alani": "Mühendislik Temel Alanı, Makine Mühendisliği, Kompozit Malzemeler, Sonlu Elemanlar Analizi, Katı Cisimler Mekaniği",
+        "sektorel_isbirligi": "Makine tasarımı ve dayanım analizi, Kompozit parça tasarımı ve üretimi, Kalıp tasarımı ve sıcak pres teknolojileri, Ürün prototipleme ve test, Makine performans ve verimlilik iyileştirme, Titreşim ve dayanım hesapları"
+      },
+      {
+        "ad_soyad": "Ömer Yavuz BOZKURT",
+        "unvan": "Prof. Dr.",
+        "telefon": "(0342) 317 25 25",
+        "e_posta": "oybozkurt@gantep.edu.tr",
+        "ilgi_alani": "Mühendislik Temel Alanı, Makine Mühendisliği, Katı Cisimler Mekaniği, Sonlu Elemanlar Analizi, Kompozit Malzemeler",
+        "sektorel_isbirligi": "Makine tasarımı ve dayanım analizi, Kompozit parça tasarımı ve üretimi, Kalıp tasarımı ve sıcak pres teknolojileri, Ar-Ge ve ürün geliştirme desteği"
+      },
+      {
+        "ad_soyad": "Nurettin Furkan DOĞAN",
+        "unvan": "Doç. Dr.",
+        "telefon": "(0342) 317 25 69",
+        "e_posta": "nfdogan@gantep.edu.tr",
+        "ilgi_alani": "Mühendislik Temel Alanı, Makine Mühendisliği, Katı Cisimler Mekaniği, Kompozit Malzemeler, Malzeme Tasarım ve Davranışları",
+        "sektorel_isbirligi": "Sayısal Analiz, Modelleme ve Simülasyon, Kompozit Malzemeler ve Yapı Teknolojileri, Hafif Yapı Malzemeleri, Termoplastik Malzemeler"
+      },
+      {
+        "ad_soyad": "Yetkin KARABULUT",
+        "unvan": "Arş. Gör.",
+        "telefon": "(0342) 317 25 07",
+        "e_posta": "ykarabulut@gantep.edu.tr",
+        "ilgi_alani": "Mühendislik Temel Alanı, Makine Mühendisliği, Malzeme Tasarım ve Davranışları, Sonlu Elemanlar Analizi, Kompozit Malzemeler",
+        "sektorel_isbirligi": "Eklemeli İmalat ve Malzeme Bilimi"
+      },
+      {
+        "ad_soyad": "Nida PULGU",
+        "unvan": "Arş. Gör.",
+        "telefon": "(0342) 317 25 41",
+        "e_posta": "pulgunida@gantep.edu.tr",
+        "ilgi_alani": "Mühendislik Temel Alanı, Makine Mühendisliği, Makine Tasarımı ve Makine Elemanları, Kaynak Teknolojileri, Kompozit Malzemeler",
+        "sektorel_isbirligi": "Otomotiv, malzeme bilimi, kompozit malzemeler"
+      },
+      {
+        "ad_soyad": "Sadettin KAPUCU",
+        "unvan": "Prof. Dr.",
+        "telefon": "(0342) 317 25 02",
+        "e_posta": "kapucu@gantep.edu.tr",
+        "ilgi_alani": "Mühendislik Temel Alanı, Makine Mühendisliği, Makine Teorisi ve Dinamiği, Robotik Mekatronik",
+        "sektorel_isbirligi": "Makine Tasarımı"
+      },
+      {
+        "ad_soyad": "Necla Kara TOĞUN",
+        "unvan": "Prof. Dr.",
+        "telefon": "(0342) 317 25 14",
+        "e_posta": "nkara@gantep.edu.tr",
+        "ilgi_alani": "Mühendislik Temel Alanı, Makine Mühendisliği, Makine Teorisi ve Dinamiği, Mekanik Titreşimler ve Gürültü",
+        "sektorel_isbirligi": "Titreşim"
+      },
+      {
+        "ad_soyad": "Ali KILIÇ",
+        "unvan": "Dr. Öğr. Üyesi",
+        "telefon": "(0342) 317 25 44",
+        "e_posta": "akilic@gantep.edu.tr",
+        "ilgi_alani": "Mühendislik Temel Alanı, Makine Mühendisliği, Mekatronik Robotik, Makine Teorisi ve Dinamiği",
+        "sektorel_isbirligi": "Kaynaklı ve talaşlı imalat yapan firmalar için fabrika yerleşimi, Otonom ve Robotik Sistemler, İş, İnşaat ve Tarım Makinelerinde tasarım ve imalat danışmanlığı"
+      },
+      {
+        "ad_soyad": "Mehmet Erkan KÜTÜK",
+        "unvan": "Dr. Öğr. Üyesi",
+        "telefon": "(0342) 317 25 34",
+        "e_posta": "mekutuk@gantep.edu.tr",
+        "ilgi_alani": "Mühendislik Temel Alanı, Makine Mühendisliği, Makine Teorisi ve Dinamiği, Robotik Kontrol Teorisi ve Uygulamaları",
+        "sektorel_isbirligi": "Mekanizma Tasarımı"
+      },
+      {
+        "ad_soyad": "Ahmet Emin KARADAĞ",
+        "unvan": "Arş. Gör.",
+        "telefon": "-",
+        "e_posta": "aemink@gantep.edu.tr",
+        "ilgi_alani": "Mühendislik Temel Alanı, Makine Mühendisliği",
+        "sektorel_isbirligi": "Mikroişlemci kodlaması, yapay zeka eğitimi ve kullanımı, robotik kontrol ve dinamik sistemler"
+      },
+      {
+        "ad_soyad": "Recep YUMRUTAŞ",
+        "unvan": "Prof. Dr.",
+        "telefon": "(0342) 317 25 20",
+        "e_posta": "yumrutas@gantep.edu.tr",
+        "ilgi_alani": "Mühendislik Temel Alanı, Makine Mühendisliği, Enerji Yakıtlar ve Yanma, Isı Transferi",
+        "sektorel_isbirligi": "Enerji verimliliği, Güneş enerjisi ile kurutma/havuz ısıtma, Yalıtım malzemesi, Soğutma ve ısı pompası, Termal enerji depolama"
+      },
+      {
+        "ad_soyad": "Mehmet Sait SÖYLEMEZ",
+        "unvan": "Prof. Dr.",
+        "telefon": "(0342) 317 25 04",
+        "e_posta": "sait@gantep.edu.tr",
+        "ilgi_alani": "Mühendislik Temel Alanı, Makine Mühendisliği, Isı Transferi, Enerji, Yenilenebilir Enerji Sistemleri",
+        "sektorel_isbirligi": "Güneş enerjisi sistem tasarımı, Atık ısı geri kazanımı, Termal sistem optimizasyonu, LPG motorları, Hidrojen üretimi"
+      },
+      {
+        "ad_soyad": "Adem ATMACA",
+        "unvan": "Prof. Dr.",
+        "telefon": "(0342) 320 39 99",
+        "e_posta": "aatmaca@gantep.edu.tr",
+        "ilgi_alani": "Mühendislik Temel Alanı, Makine Mühendisliği, Enerji, Termodinamik, Isı Transferi",
+        "sektorel_isbirligi": "Güneş enerjisi ve PV güç santrali, Çimento endüstrisinde enerji verimliliği, Ekserji analizleri, Karbon ayak izi, Yapay zekâ ile PV arıza tespiti"
+      },
+      {
+        "ad_soyad": "Hüseyin YAĞLI",
+        "unvan": "Doç. Dr.",
+        "telefon": "(0342) 317 25 37",
+        "e_posta": "yagli@gantep.edu.tr",
+        "ilgi_alani": "Mühendislik Temel Alanı, Makine Mühendisliği, Enerji, Termodinamik, Yenilenebilir Enerji Sistemleri",
+        "sektorel_isbirligi": "Isı iletim katsayısı ölçümleri, Yağ–yakıt analizi, Egzoz ve emisyon analizi, Buhar kazanları, Atık ısı geri kazanımı, Karbon ayak izi"
+      },
+      {
+        "ad_soyad": "Emrullah KOCAMAN",
+        "unvan": "Arş. Gör.",
+        "telefon": "(0342) 317 25 59",
+        "e_posta": "ekocaman@gantep.edu.tr",
+        "ilgi_alani": "Mühendislik Temel Alanı, Makine Mühendisliği, Enerji",
+        "sektorel_isbirligi": "Isı iletim katsayısı ölçümleri, Yağ–yakıt analizi, Enerji sistemleri, Karbon ayak izi ve enerji verimliliği"
+      },
+      {
+        "ad_soyad": "Ahmet İhsan KUTLAR",
+        "unvan": "Prof. Dr.",
+        "telefon": "(0342) 317 25 43",
+        "e_posta": "aikutlar@gantep.edu.tr",
+        "ilgi_alani": "Mühendislik Temel Alanı, Makine Mühendisliği, Akışkanlar Mekaniği, Aerodinamik, Termodinamik",
+        "sektorel_isbirligi": "Akışkanlar Mekaniği, Termodinamik"
+      },
+      {
+        "ad_soyad": "Melda ÇARPINLIOĞLU",
+        "unvan": "Prof. Dr.",
+        "telefon": "(0342) 317 25 09",
+        "e_posta": "melda@gantep.edu.tr",
+        "ilgi_alani": "Mühendislik Temel Alanı, Makine Mühendisliği, Akışkanlar Mekaniği, Isı Transferi, Termodinamik",
+        "sektorel_isbirligi": "Sistem tasarım kalibrasyon, sistem modifikasyon, enerji alanında inovasyon, atık enerji dönüşümü, AR-GE ve ÜRGE"
+      },
+      {
+        "ad_soyad": "Mehmet Yaşar Gündoğdu",
+        "unvan": "Prof. Dr.",
+        "telefon": "(0342) 317 25 54",
+        "e_posta": "gundogdu@gantep.edu.tr",
+        "ilgi_alani": "Mühendislik Temel Alanı, Makine Mühendisliği, Akışkanlar Mekaniği, Termodinamik, Yenilenebilir Enerji Sistemleri",
+        "sektorel_isbirligi": "Belirtilmemiş"
+      },
+      {
+        "ad_soyad": "Emrah ÖZAHİ",
+        "unvan": "Prof. Dr.",
+        "telefon": "(0342) 317 25 67",
+        "e_posta": "ozahi@gantep.edu.tr",
+        "ilgi_alani": "Mühendislik Temel Alanı, Makine Mühendisliği, Akışkanlar Mekaniği, Termodinamik, Isı Transferi",
+        "sektorel_isbirligi": "Atıktan enerji üretimi, Sıfır atık, Tesis termodinamik ve termoekonomik analizleri, Enerji verimliliği, Yalın enerji"
+      },
+      {
+        "ad_soyad": "Eren ÖZKUR",
+        "unvan": "Arş. Gör.",
+        "telefon": "(0342) 317 25 24",
+        "e_posta": "erenozkur@gantep.edu.tr",
+        "ilgi_alani": "Mühendislik Temel Alanı, Makine Mühendisliği, Termodinamik, Akışkanlar Mekaniği",
+        "sektorel_isbirligi": "Atıktan enerji üretimi, Termodinamik analizler, Sıfır atık, Nanoakışkanlar"
+      }
+    ]
+  },
+  {
+    "bolum": "Elektrik-Elektronik Mühendisliği",
+    "akademik_kadro": [
+      {
+        "ad_soyad": "Tolgay Kara",
+        "unvan": "Doç. Dr.",
+        "telefon": "(0342) 317 21 35",
+        "e_posta": "kara@gantep.edu.tr",
+        "ilgi_alani": "Mühendislik Temel Alanı, Elektrik-Elektronik ve Haberleşme Mühendisliği, Kontrol Teorisi ve Uygulamaları, Otonom Sistemler",
+        "sektorel_isbirligi": "Belirtilmemiş"
+      },
+      {
+        "ad_soyad": "Nuran Doğru",
+        "unvan": "Prof. Dr.",
+        "telefon": "(0342) 317 21 32",
+        "e_posta": "dogru@gantep.edu.tr",
+        "ilgi_alani": "Mühendislik Temel Alanı, Elektrik-Elektronik ve Haberleşme Mühendisliği, Optik, Fotonik, Opto Elektronik",
+        "sektorel_isbirligi": "Belirtilmemiş"
+      },
+      {
+        "ad_soyad": "İsa Akkaya",
+        "unvan": "Arş. Gör.",
+        "telefon": "(0342) 317 21 45",
+        "e_posta": "isaakkaya@gantep.edu.tr",
+        "ilgi_alani": "Mühendislik Temel Alanı, Elektrik-Elektronik Mühendisliği, Elektronik",
+        "sektorel_isbirligi": "Belirtilmemiş"
+      },
+      {
+        "ad_soyad": "Ergun Erçelebi",
+        "unvan": "Prof. Dr.",
+        "telefon": "(0342) 317 21 11",
+        "e_posta": "ercelebi@gantep.edu.tr",
+        "ilgi_alani": "Mühendislik Temel Alanı, Elektrik-Elektronik ve Haberleşme Mühendisliği, Gömülü Sistemler, İşaret İşleme, Makine Öğrenmesi",
+        "sektorel_isbirligi": "Belirtilmemiş"
+      },
+      {
+        "ad_soyad": "Arif Nacaroğlu",
+        "unvan": "Prof. Dr.",
+        "telefon": "(0342) 360 12 00",
+        "e_posta": "arif1@gantep.edu.tr",
+        "ilgi_alani": "Mühendislik Temel Alanı, Elektrik-Elektronik ve Haberleşme Mühendisliği, Devreler ve Sistemler Teorisi, İşaret İşleme, Ses ve Konuşma İşleme",
+        "sektorel_isbirligi": "Belirtilmemiş"
+      },
+      {
+        "ad_soyad": "Taner İnce",
+        "unvan": "Doç. Dr.",
+        "telefon": "(0342) 317 21 04",
+        "e_posta": "tanerince@gantep.edu.tr",
+        "ilgi_alani": "Mühendislik Temel Alanı, Elektrik-Elektronik Mühendisliği, İşaret İşleme, Görüntü İşleme, Yapay Öğrenme",
+        "sektorel_isbirligi": "Belirtilmemiş"
+      },
+      {
+        "ad_soyad": "Nurdal Watsuji",
+        "unvan": "Dr. Öğr. Üyesi",
+        "telefon": "(0342) 317 21 06",
+        "e_posta": "watsuji@gantep.edu.tr",
+        "ilgi_alani": "Mühendislik Temel Alanı, Elektrik-Elektronik Mühendisliği, Görüntü İşleme, İşaret İşleme, Sayısal Tasarım",
+        "sektorel_isbirligi": "Belirtilmemiş"
+      },
+      {
+        "ad_soyad": "Serkan Özbay",
+        "unvan": "Dr. Öğr. Üyesi",
+        "telefon": "(0342) 317 21 34",
+        "e_posta": "sozbay@gantep.edu.tr",
+        "ilgi_alani": "Mühendislik Temel Alanı, Elektrik-Elektronik ve Haberleşme Mühendisliği, Devreler ve Sistemler Teorisi, İşaret İşleme, Bilgisayarla Görme",
+        "sektorel_isbirligi": "Belirtilmemiş"
+      },
+      {
+        "ad_soyad": "Ahmet Said Dedeoğlu",
+        "unvan": "Arş. Gör.",
+        "telefon": "(0342) 317 21 12",
+        "e_posta": "dedeoglu@gantep.edu.tr",
+        "ilgi_alani": "Mühendislik Temel Alanı, Elektrik-Elektronik Mühendisliği, Devreler ve Sistemler Teorisi",
+        "sektorel_isbirligi": "Belirtilmemiş"
+      },
+      {
+        "ad_soyad": "Gölge Ögücü Yetkin",
+        "unvan": "Prof. Dr.",
+        "telefon": "(0342) 317 21 13",
+        "e_posta": "ogucu@gantep.edu.tr",
+        "ilgi_alani": "Mühendislik Temel Alanı, Elektrik-Elektronik Mühendisliği, Elektromanyetik ,Mikrodalga ve Anten Teknolojileri, Haberleşme, İşaret İşleme",
+        "sektorel_isbirligi": "Belirtilmemiş"
+      },
+      {
+        "ad_soyad": "Mahmut Aykaç",
+        "unvan": "Dr. Öğr. Üyesi",
+        "telefon": "?",
+        "e_posta": "maykac@gantep.edu.tr",
+        "ilgi_alani": "Mühendislik Temel Alanı Elektrik-Elektronik ve Haberleşme Mühendisliği Haberleşme Görüntü İşleme Makine Öğrenmesi",
+        "sektorel_isbirligi": "Belirtilmemiş"
+      },
+      {
+        "ad_soyad": "Mehmet Demir",
+        "unvan": "Dr. Öğr. Üyesi",
+        "telefon": "(0342) 317 21 53",
+        "e_posta": "mehmetdemir@gantep.edu.tr",
+        "ilgi_alani": "Mühendislik Temel Alanı, Elektrik-Elektronik Mühendisliği, İşaret İşleme, Görüntü İşleme, Yapay Öğrenme",
+        "sektorel_isbirligi": "Belirtilmemiş"
+      },
+      {
+        "ad_soyad": "Ahmet Mete Vural",
+        "unvan": "Doç. Dr.",
+        "telefon": "(0342) 317 21 28",
+        "e_posta": "mvural@gantep.edu.tr",
+        "ilgi_alani": "Mühendislik Temel Alanı, Elektrik-Elektronik ve Haberleşme Mühendisliği, Elektrik Enerjisi ve Güç Sistemleri, Güç Elektroniği, Akıllı Elektrik Şebekeleri",
+        "sektorel_isbirligi": "Belirtilmemiş"
+      },
+      {
+        "ad_soyad": "Uğur Cem Hasar",
+        "unvan": "Prof. Dr.",
+        "telefon": "(0342) 317 21 31",
+        "e_posta": "uchasar@gantep.edu.tr",
+        "ilgi_alani": "Mühendislik Temel Alanı, Elektrik-Elektronik Mühendisliği, Elektromanyetik, Mikrodalga ve Anten Teknolojileri, Biyoenformatik",
+        "sektorel_isbirligi": "Belirtilmemiş"
+      },
+      {
+        "ad_soyad": "Musa Bute",
+        "unvan": "Dr. Öğr. Üyesi",
+        "telefon": "(0342) 317 21 15",
+        "e_posta": "mbute@gantep.edu.tr",
+        "ilgi_alani": "Mühendislik Temel Alanı , Elektrik-Elektronik Mühendisliği, Elektromanyetik, Mikrodalga ve Anten Teknolojileri",
+        "sektorel_isbirligi": "Belirtilmemiş"
+      },
+      {
+        "ad_soyad": "Ali Osman Arslan",
+        "unvan": "Dr. Öğr. Üyesi",
+        "telefon": "(0342) 317 21 49",
+        "e_posta": "aoarslan@gantep.edu.tr",
+        "ilgi_alani": "Mühendislik Temel Alanı, Elektrik-Elektronik Mühendisliği, Elektrik Makineleri ve Enerji Dönüşümü, Elektrik Enerjisi ve Güç Sistemleri, Elektrik Tesisleri",
+        "sektorel_isbirligi": "Belirtilmemiş"
+      },
+      {
+        "ad_soyad": "Şule Öztürk",
+        "unvan": "Arş. Gör.",
+        "telefon": "(0342) 317 21 48",
+        "e_posta": "suleboz@gantep.edu.tr",
+        "ilgi_alani": "Mühendislik Temel Alanı, Elektrik-Elektronik ve Haberleşme Mühendisliği",
+        "sektorel_isbirligi": "Belirtilmemiş"
+      },
+      {
+        "ad_soyad": "Sema Kayhan",
+        "unvan": "Doç. Dr.",
+        "telefon": "(0342) 317 21 14",
+        "e_posta": "skoc@gantep.edu.tr",
+        "ilgi_alani": "Mühendislik Temel Alanı, Elektrik-Elektronik Mühendisliği, Görüntü İşleme",
+        "sektorel_isbirligi": "Belirtilmemiş"
+      },
+      {
+        "ad_soyad": "Seydi Kaçmaz",
+        "unvan": "Dr. Öğr. Üyesi",
+        "telefon": "?",
+        "e_posta": "seydikacmaz@gantep.edu.tr",
+        "ilgi_alani": "Mühendislik Temel Alanı, Elektrik-Elektronik Mühendisliği, Görüntü İşleme, Biyomedikal, İşaret İşleme",
+        "sektorel_isbirligi": "Belirtilmemiş"
+      }
+    ]
+  },
+  {
+    "bolum": "Gıda Mühendisliği",
+    "akademik_kadro": [
+      {
+        "ad_soyad": "Hüseyin Bozkurt",
+        "unvan": "Prof. Dr.",
+        "telefon": "(0342) 317 23 11",
+        "e_posta": "hbozkurt@gantep.edu.tr",
+        "ilgi_alani": "Mühendislik Temel Alanı, Gıda Bilimleri ve Mühendisliği, Et Teknolojisi, Gıda Mikrobiyolojisi, Gıda Teknolojileri",
+        "sektorel_isbirligi": "Kalite Kontrol, Et ürünleri, Aktif Ambalaj, Gıda Mikrobiyolojisi"
+      },
+      {
+        "ad_soyad": "Esra İbanoğlu",
+        "unvan": "Prof. Dr.",
+        "telefon": "(0342) 317 23 16",
+        "e_posta": "ibanoglu@gantep.edu.tr",
+        "ilgi_alani": "Mühendislik Temel Alanı, Gıda Bilimleri ve Mühendisliği, Gıda Kimyası, Gıda Teknolojileri, Gıda Biyoteknolojisi",
+        "sektorel_isbirligi": "Biyomalzemeler, Emülsiyon, Köpük, Jel Yapılar, Fonksiyonel gıdalar, Kıvam vericiler, Çikolata, Şekerleme."
+      },
+      {
+        "ad_soyad": "Fahrettin Göğüş",
+        "unvan": "Prof. Dr.",
+        "telefon": "(0342) 317 23 10",
+        "e_posta": "fahret@gantep.edu.tr",
+        "ilgi_alani": "Mühendislik Temel Alanı, Gıda Bilimleri ve Mühendisliği, Gıda Kimyası, Yağ Teknolojisi, Gıda Bilimi",
+        "sektorel_isbirligi": "Bitkisel Yağ Üretimi ve Rafinasyon, Gıda İşleme Teknolojileri, Kurutma Teknolojileri, Fonksiyonel Gıda Bileşenleri, Ar-Ge ve Ürün Geliştirme, Gıda Atıklarının Değerlendirilmesi"
+      },
+      {
+        "ad_soyad": "Emine Erçelebi",
+        "unvan": "Prof. Dr.",
+        "telefon": "(0342) 371 23 08",
+        "e_posta": "alben@gantep.edu.tr",
+        "ilgi_alani": "Mühendislik Temel Alanı, Gıda Bilimleri ve Mühendisliği, Gıda Bilimi",
+        "sektorel_isbirligi": "Gıda Proteinleri, Gıda Mikrobiyoloisi, Hidrokolloidler, Gıda Emülsiyonları."
+      },
+      {
+        "ad_soyad": "Sibel Fadıloğlu",
+        "unvan": "Prof. Dr.",
+        "telefon": "(0342) 317 23 17",
+        "e_posta": "fadiloglu@gantep.edu.tr",
+        "ilgi_alani": "Mühendislik Temel Alanı, Gıda Bilimleri ve Mühendisliği, Gıda Bilimi, Gıda Kimyası, Yağ Teknolojisi",
+        "sektorel_isbirligi": "Yağların enzimatik reaksiyonlarla modifikasyonu, gıda proseslerinde enzimlerin kullanımı."
+      },
+      {
+        "ad_soyad": "Çiğdem Aykaç",
+        "unvan": "Prof. Dr.",
+        "telefon": "(0342) 317 23 07",
+        "e_posta": "aykac@gantep.edu.tr",
+        "ilgi_alani": "Mühendislik Temel Alanı, Gıda Bilimleri ve Mühendisliği, Gıda Bilimi, Gıda Kimyası",
+        "sektorel_isbirligi": "Esnek ambalaj, aktif ambalaj, nişasta bazlı şekerler, enzimatik prosesler"
+      },
+      {
+        "ad_soyad": "Hasene Keskin Çavdar",
+        "unvan": "Doç. Dr.",
+        "telefon": "(0342) 317 23 19",
+        "e_posta": "hasenekeskin@gantep.edu.tr",
+        "ilgi_alani": "Mühendislik Temel Alanı, Gıda Bilimleri ve Mühendisliği, Gıda Kimyası, Gıda Teknolojileri, Yağ Teknolojisi",
+        "sektorel_isbirligi": "Atıkların Değerlendirilmesi, Fonksiyonel Gıdalar, Ekstraksiyon Teknolojileri, Enzimler, Yağ Teknolojisi ve Lipid Modifikasyonu"
+      },
+      {
+        "ad_soyad": "Songül Şahin Ercan",
+        "unvan": "Arş. Gör. Dr.",
+        "telefon": "(0342) 317 23 39",
+        "e_posta": "sosahin@gantep.edu.tr",
+        "ilgi_alani": "Mühendislik Temel Alanı, Gıda Bilimleri ve Mühendisliği, Gıda Teknolojileri, Gıda Biyoteknolojisi",
+        "sektorel_isbirligi": "Fermente gıda ürünler"
+      },
+      {
+        "ad_soyad": "Esra Ünlü",
+        "unvan": "Arş. Gör. Dr.",
+        "telefon": "(0342) 317 23 77",
+        "e_posta": "ebasarici@gantep.edu.tr",
+        "ilgi_alani": "Mühendislik Temel Alanı, Gıda Bilimleri ve Mühendisliği",
+        "sektorel_isbirligi": "Gıda Kimyası, Meyve- Sebze Teknolojisi, Tahıl Teknolojisi"
+      },
+      {
+        "ad_soyad": "Aykut Önder Barazi",
+        "unvan": "Arş. Gör. Dr.",
+        "telefon": "(0342) 317 23 40",
+        "e_posta": "barazi@gantep.edu.tr",
+        "ilgi_alani": "Mühendislik Temel Alanı, Gıda Bilimleri ve Mühendisliği, Gıda Mikrobiyolojisi, Gıda Güvenliği, Gıda Teknolojileri",
+        "sektorel_isbirligi": "Fonksiyonel gıdalar, Süt ve süt ürünleri, Gıda ambalajları, Çikolata ve şekerleme, Probiyotik gıdalar, Fermente ürünler, Un ve unlu mamüller, Esansiyel ve değerli yağlar"
+      },
+      {
+        "ad_soyad": "Sevim Kaya",
+        "unvan": "Prof. Dr.",
+        "telefon": "(0342) 317 23 12",
+        "e_posta": "kaya@gantep.edu.tr",
+        "ilgi_alani": "Mühendislik Temel Alanı, Gıda Bilimleri ve Mühendisliği, Süt Teknolojisi, Gıda Teknolojileri",
+        "sektorel_isbirligi": "Süt Ürünleri, Peynir Teknolojisi, Gıda Paketleme"
+      },
+      {
+        "ad_soyad": "Ahmet Kaya",
+        "unvan": "Prof. Dr.",
+        "telefon": "(0342) 317 23 56",
+        "e_posta": "kaya@gantep.edu.tr",
+        "ilgi_alani": "Mühendislik Temel Alanı, Gıda Bilimleri ve Mühendisliği, Temel İşlemler, Yağ Teknolojisi, Süt Teknolojisi",
+        "sektorel_isbirligi": "Antep Fıstığı ve Badem Ezmesi, Çikolata, Sade Yağ Üretimi"
+      },
+      {
+        "ad_soyad": "Medeni Maskan",
+        "unvan": "Prof. Dr.",
+        "telefon": "(0342) 317 23 21",
+        "e_posta": "maskan@gantep.edu.tr",
+        "ilgi_alani": "Mühendislik Temel Alanı, Gıda Bilimleri ve Mühendisliği, Temel İşlemler, Meyve ve Sebze Teknolojisi, Bitkisel Yağ Teknolojisi",
+        "sektorel_isbirligi": "Gıdaların Kurutulması, Meyve ve Sebze Teknolojisi, Bitkisel Yağ Teknolojisi"
+      },
+      {
+        "ad_soyad": "Mustafa Bayram",
+        "unvan": "Prof. Dr.",
+        "telefon": "(0342) 317 23 04",
+        "e_posta": "mbayram@gantep.edu.tr",
+        "ilgi_alani": "Mühendislik Temel Alanı, Gıda Bilimleri ve Mühendisliği, Tahıl Teknolojisi, Temel İşlemler, Gıda Teknolojileri",
+        "sektorel_isbirligi": "Fabrika tasarım, Gıda işleme makineleri, makarna, protein üretimi, un, bakliyat, bulgur, antep fıstığı, nişasta, fermentasyon ürünleri, kurutulmuş ürünler, yapay et, tahıl ürünleri işleme"
+      },
+      {
+        "ad_soyad": "Ali Coşkun Dalgıç",
+        "unvan": "Prof. Dr.",
+        "telefon": "(0342) 317 23 18",
+        "e_posta": "dalgic@gantep.edu.tr",
+        "ilgi_alani": "Mühendislik Temel Alanı, Gıda Bilimleri ve Mühendisliği, Temel İşlemler, Gıda Teknolojileri, Gıda Biyoteknolojisi",
+        "sektorel_isbirligi": "Süreç Tasarımı, Süreç Simülasyonu, Dijital ikiz, Gıda güvenliği, Gıda kalite yönetimi, Akreditasyon sistemleri, Biyoreaktör tasarımı, Deney Tasarımı, İstatistiksel Süreç Kontrol"
+      },
+      {
+        "ad_soyad": "Hatice Neval Özbek",
+        "unvan": "Doç. Dr.",
+        "telefon": "(0342) 317 23 96",
+        "e_posta": "haticeneval@gantep.edu.tr",
+        "ilgi_alani": "Mühendislik Temel Alanı, Gıda Bilimleri ve Mühendisliği, Gıda Kimyası, Meyve ve Sebze Teknolojisi",
+        "sektorel_isbirligi": "Gıda İşleme Teknolojileri, Meyve-Sebze Kurutma ve İşleme, Fonksiyonel Gıda Bileşenleri, Ar-Ge ve Ürün Geliştirme, Gıda Atıklarının Değerlendirilmesi"
+      },
+      {
+        "ad_soyad": "Fatih Balcı",
+        "unvan": "Dr. Öğr. Üyesi",
+        "telefon": "(0342) 317 23 05",
+        "e_posta": "fbalci@gantep.edu.tr",
+        "ilgi_alani": "Mühendislik Temel Alanı, Gıda Bilimleri ve Mühendisliği, Gıda Teknolojileri, Tahıl Teknolojisi, Temel İşlemler",
+        "sektorel_isbirligi": "Kurumsal ve Ürün Karbon Ayak İzi, Su Ayak İzi, Yaşam Döngüsü Analizi (LCA), CBAM ve Yeşil Mutabakat, Gıda Sanayi, Sürdürülebilirlik"
+      },
+      {
+        "ad_soyad": "Burcu Gökkaya Erdem",
+        "unvan": "Dr. Öğr. Üyesi",
+        "telefon": "(0342) 317 23 13",
+        "e_posta": "gokkayaburcu@gantep.edu.tr",
+        "ilgi_alani": "Mühendislik Temel Alanı, Gıda Bilimleri ve Mühendisliği, Gıda Teknolojileri",
+        "sektorel_isbirligi": "Gıda Ambalajlama, Gıda Teknolojisi, Fonksiyonel Gıdalar"
+      },
+      {
+        "ad_soyad": "Sultan Can",
+        "unvan": "Arş. Gör.",
+        "telefon": "(0342) 317 23 44",
+        "e_posta": "sultan@gantep.edu.tr",
+        "ilgi_alani": "Mühendislik Temel Alanı, Gıda Bilimleri ve Mühendisliği, Gıda Bilimi, Gıda Biyoteknolojisi, Gıda Teknolojileri",
+        "sektorel_isbirligi": "Spray Drying (Püskürtmeli Kurutma), Sebze meyvelerden biyoaktif bileşen eldesi, Biyoaktivite analizleri"
+      },
+      {
+        "ad_soyad": "Andaç Koç",
+        "unvan": "Arş. Gör.",
+        "telefon": "(0342) 317 23 03",
+        "e_posta": "andackoc@gantep.edu.tr",
+        "ilgi_alani": "Mühendislik Temel Alanı, Gıda Bilimleri ve Mühendisliği, Gıda Kimyası, Tahıl Teknolojisi, Gıda Teknolojileri",
+        "sektorel_isbirligi": "Tahıl Teknolojisi, Çikolata"
+      }
+    ]
+  },
+  {
+    "bolum": "İnşaat Mühendisliği",
+    "akademik_kadro": [
+      {
+        "ad_soyad": "Nihat Atmaca",
+        "unvan": "Prof. Dr.",
+        "telefon": "(0342) 317 24 14",
+        "e_posta": "atmaca@gantep.edu.tr",
+        "ilgi_alani": "Mühendislik Temel Alanı, İnşaat Mühendisliği, Yapı Malzemeleri, Betonarme Yapılar, Deprem",
+        "sektorel_isbirligi": "Beton teknolojisi, Lif takviyeli beton, Sürdürülebilir yapı malzemeleri, Atık geri dönüşümü, Beton dayanıklılığı (durabilite), Betonarme yapı tasarımı, Yapısal güçlendirme, Deprem dayanımı yüksek yapılar"
+      },
+      {
+        "ad_soyad": "Esra Mete Güneyisi",
+        "unvan": "Prof. Dr.",
+        "telefon": "(0342) 317 24 10",
+        "e_posta": "eguneyisi@gantep.edu.tr",
+        "ilgi_alani": "Mühendislik Temel Alanı, İnşaat Mühendisliği, Deprem, Betonarme Yapılar, Çelik Yapılar",
+        "sektorel_isbirligi": "Deprem, Betonarme Yapılar, Çelik Yapılar, Beton teknolojisi, Lif takviyeli beton, Yapısal güçlendirme, Hasarsız muayene (NDT), Sismik performans analizi, Yeşil bina ve karbon azaltımı, Yapı bilgi modellemesi (BIM)"
+      },
+      {
+        "ad_soyad": "Mehmet Tan",
+        "unvan": "Arş. Gör.",
+        "telefon": "(0342) 317 24 76",
+        "e_posta": "mehmettan@gantep.edu.tr",
+        "ilgi_alani": "Mühendislik Temel Alanı, İnşaat Mühendisliği, Deprem, Betonarme Yapılar, Yapı Malzemeleri",
+        "sektorel_isbirligi": "Deprem, Betonarme yapılar, Beton teknolojisi, Lif takviyeli beton, Yapısal güçlendirme, Hasarsız muayene (NDT), Performans analizi, Yapay zeka, Yeşil bina ve karbon azaltımı"
+      },
+      {
+        "ad_soyad": "Ali Fırat Çabalar",
+        "unvan": "Prof. Dr.",
+        "telefon": "(0 342) 317 24 17",
+        "e_posta": "cabalar@gantep.edu.tr",
+        "ilgi_alani": "Mühendislik Temel Alanı, İnşaat Mühendisliği, Geoteknik, Zemin Mekaniği, Deprem",
+        "sektorel_isbirligi": "Geoteknik, Zemin Mekaniği, Deprem, Zemin iyileştirme teknikleri, Derin temel sistemleri, Zemin sıvılaşması analizi, Taşıma gücü ve oturma analizi, Şev stabilitesi ve heyelan kontrolü, Deprem etkisi altında zemin-yapı etkileşimi, Atık malzemelerin geri dönüşümü"
+      },
+      {
+        "ad_soyad": "Hamza Güllü",
+        "unvan": "Prof. Dr.",
+        "telefon": "(0 342) 317 24 33",
+        "e_posta": "hgullu@gantep.edu.tr",
+        "ilgi_alani": "Mühendislik Temel Alanı, İnşaat Mühendisliği, Deprem, Mühendislik Tasarımı",
+        "sektorel_isbirligi": "Deprem, Zemin iyileştirme teknikleri, Derin temel sistemleri, Zemin sıvılaşması analizi, Taşıma gücü ve oturma analizi, Betonarme Yapılar, Yapısal güçlendirme"
+      },
+      {
+        "ad_soyad": "Kayahan Eriten",
+        "unvan": "Arş. Gör.",
+        "telefon": "(0 342) 317 24 75",
+        "e_posta": "kayahaneriten@gantep.edu.tr",
+        "ilgi_alani": "Mühendislik Temel Alanı, İnşaat Mühendisliği, Geoteknik, Deprem, Rüzgar",
+        "sektorel_isbirligi": "Geoteknik, Zemin Mekaniği, Deprem, Zemin iyileştirme teknikleri, Derin temel sistemleri, Zemin sıvılaşması analizi, Taşıma gücü ve oturma analizi, Şev stabilitesi ve heyelan kontrolü, Deprem etkisi altında zemin-yapı etkileşimi"
+      },
+      {
+        "ad_soyad": "Mustafa Günal",
+        "unvan": "Prof. Dr.",
+        "telefon": "(0342) 317 24 16",
+        "e_posta": "gunal@gantep.edu.tr",
+        "ilgi_alani": "Mühendislik Temel Alanı, İnşaat Mühendisliği, Akışkanlar Mekaniği, Sayısal Modelleme",
+        "sektorel_isbirligi": "Akışkanlar Mekaniği, Sayısal Modelleme, Hesaplamalı akışkanlar dinamiği (CFD), Hidrolik yapı tasarımı, Taşkın ve sel modellemesi, Kıyı ve liman mühendisliği, Boru hatları ve basınçlı akış sistemleri"
+      },
+      {
+        "ad_soyad": "Aytaç Güven",
+        "unvan": "Prof. Dr.",
+        "telefon": "(0342) 317 24 29",
+        "e_posta": "aguven@gantep.edu.tr",
+        "ilgi_alani": "Mühendislik Temel Alanı, İnşaat Mühendisliği, Akışkanlar Mekaniği, Sayısal Modelleme, Hidroloji, İklim Değişikliği",
+        "sektorel_isbirligi": "Akışkanlar Mekaniği, Sayısal Modelleme, Hidroloji, Hidrolik yapı tasarımı, Taşkın modellemesi, Yenilenebilir enerji sistemleri, Su kaynakları ve hidroelektrik optimizasyonu, Sürdürülebilir enerji altyapısı"
+      },
+      {
+        "ad_soyad": "Mehmet İshak Yüce",
+        "unvan": "Prof. Dr.",
+        "telefon": "(0342) 317 26 50",
+        "e_posta": "yuce@gantep.edu.tr",
+        "ilgi_alani": "Mühendislik Temel Alanı, İnşaat Mühendisliği, Akışkanlar Mekaniği, Hidromekanik, Hidroloji",
+        "sektorel_isbirligi": "Akışkanlar Mekaniği, Sayısal Modelleme, Hidroloji, CFD, Taşkın ve sel modellemesi, Baraj tasarımı, Su Kaynakları Mühendisliği, İçme suyu temini, Hidroelektrik, Dere ıslahı"
+      },
+      {
+        "ad_soyad": "Ayşe Yeter Günal",
+        "unvan": "Dr. Öğr. Üyesi",
+        "telefon": "(0342) 317 24 12",
+        "e_posta": "agunal@gantep.edu.tr",
+        "ilgi_alani": "Mühendislik Temel Alanı, İnşaat Mühendisliği, Akışkanlar Mekaniği, Hidroloji",
+        "sektorel_isbirligi": "Akışkanlar Mekaniği, Sayısal Modelleme, CFD, Hidrolik yapı tasarımı, Taşkın ve sel modellemesi, Kıyı ve liman mühendisliği, Boru hatları, Rüzgâr yükü, Baraj ve su yapıları"
+      },
+      {
+        "ad_soyad": "Abdulhadi Pala",
+        "unvan": "Arş. Gör. Dr.",
+        "telefon": "(0342) 317 24 30",
+        "e_posta": "ahpala@gantep.edu.tr",
+        "ilgi_alani": "Mühendislik Temel Alanı, İnşaat Mühendisliği, Hidroloji, Risk Analizi, Su Kaynakları ve Su Yapıları",
+        "sektorel_isbirligi": "Hidroloji, Risk Analizi, Su Kaynakları ve Su Yapıları, Taşkın ve sel risk analizi, Baraj ve gölet tasarımı, Hidrolik yapı optimizasyonu, Su temini, Taşkın erken uyarı sistemleri"
+      },
+      {
+        "ad_soyad": "Fetihhan Uğur",
+        "unvan": "Arş. Gör.",
+        "telefon": "(0342) 317 24 94",
+        "e_posta": "fetihhanugur@gantep.edu.tr",
+        "ilgi_alani": "Mühendislik Temel Alanı, İnşaat Mühendisliği, Akışkanlar Mekaniği, Hidroloji, Hidromekanik",
+        "sektorel_isbirligi": "Akışkanlar Mekaniği, Hidroloji, Hidromekanik, CFD, Hidrolik yapı tasarımı, Baraj ve gölet mühendisliği, Taşkın ve sel modellemesi, Su ve sediment taşınımı analizi"
+      },
+      {
+        "ad_soyad": "Mustafa Özakça",
+        "unvan": "Prof. Dr.",
+        "telefon": "(0342) 317 24 07",
+        "e_posta": "ozakca@gantep.edu.tr",
+        "ilgi_alani": "Mühendislik Temel Alanı, İnşaat Mühendisliği, Katı Cisimler Mekaniği, Yapı Mekaniği, Sayısal Modelleme",
+        "sektorel_isbirligi": "Katı Cisimler Mekaniği, Yapı Mekaniği, Sayısal Modelleme, Sonlu elemanlar yöntemi (FEM), Yapısal analiz, Deprem mühendisliği ve sismik analiz, Yapı güçlendirme"
+      },
+      {
+        "ad_soyad": "Abdulkadir Çevik",
+        "unvan": "Prof. Dr.",
+        "telefon": "(0342) 317 24 29",
+        "e_posta": "akcevik@gantep.edu.tr",
+        "ilgi_alani": "Mühendislik Temel Alanı, İnşaat Mühendisliği, Betonarme Yapılar, Yapı Mekaniği, Çelik Yapılar",
+        "sektorel_isbirligi": "Beton teknolojisi, Lif takviyeli beton, Sürdürülebilir yapı malzemeleri, Beton dayanıklılığı, Betonarme yapı tasarımı, Yapısal güçlendirme, Jeopolimer beton, Çelik yapılar, Mühendislikte yapay zeka uygulamaları"
+      },
+      {
+        "ad_soyad": "Nildem Tayşi",
+        "unvan": "Prof. Dr.",
+        "telefon": "(0342) 317 24 05",
+        "e_posta": "taysi@gantep.edu.tr",
+        "ilgi_alani": "Mühendislik Temel Alanı, İnşaat Mühendisliği, Katı Cisimler Mekaniği, Yapı Mekaniği, Optimizasyon ve Teknikleri",
+        "sektorel_isbirligi": "Katı Cisimler Mekaniği, Yapı Mekaniği, Optimizasyon ve Teknikleri, Yapısal tasarım optimizasyonu, Sonlu elemanlar yöntemi (FEM), Betonarme ve çelik yapı optimizasyonu"
+      },
+      {
+        "ad_soyad": "Talha Ekmekyapar",
+        "unvan": "Prof. Dr.",
+        "telefon": "(0342) 317 24 08",
+        "e_posta": "ekmekyapar@gantep.edu.tr",
+        "ilgi_alani": "Mühendislik Temel Alanı, İnşaat Mühendisliği, Katı Cisimler Mekaniği, Yapı Mekaniği",
+        "sektorel_isbirligi": "Katı Cisimler Mekaniği, Yapı Mekaniği, Sayısal Modelleme, FEM, Yapısal analiz ve tasarım, Deprem mühendisliği, Yapı güçlendirme, Prefabrik yapılar"
+      },
+      {
+        "ad_soyad": "Mehmet Tolga Göğüş",
+        "unvan": "Doç. Dr.",
+        "telefon": "(0342) 317 24 25",
+        "e_posta": "mtgogus@gantep.edu.tr",
+        "ilgi_alani": "Mühendislik Temel Alanı, İnşaat Mühendisliği, Katı Cisimler Mekaniği, Yapı Mekaniği",
+        "sektorel_isbirligi": "Katı Cisimler Mekaniği, Yapı Mekaniği, Sayısal Modelleme, FEM, Yapısal analiz, Betonarme ve çelik yapı davranışı, Deprem mühendisliği, Yapı güçlendirme"
+      },
+      {
+        "ad_soyad": "Mehmet Eren Gülşan",
+        "unvan": "Prof. Dr.",
+        "telefon": "(0342) 317 24 21",
+        "e_posta": "gulsan@gantep.edu.tr",
+        "ilgi_alani": "Mühendislik Temel Alanı, İnşaat Mühendisliği, Yapı Mekaniği, Betonarme Yapılar",
+        "sektorel_isbirligi": "Beton teknolojisi, Lif takviyeli beton, Sürdürülebilir yapı malzemeleri, Beton dayanıklılığı, Betonarme yapı tasarımı, Yapısal güçlendirme, Jeopolimer beton"
+      },
+      {
+        "ad_soyad": "Fatih Yıldızhan",
+        "unvan": "Arş. Gör.",
+        "telefon": "(0342) 317 24 73",
+        "e_posta": "fyildizhan@gantep.edu.tr",
+        "ilgi_alani": "Mühendislik Temel Alanı, İnşaat Mühendisliği, Ulaşım Planlaması, Ulaşım ve Trafik, Ulaştırma Yapıları Mühendisliği",
+        "sektorel_isbirligi": "Akıllı ulaşım sistemleri (ITS), Şehir içi ulaşım modellemesi, Yol geometrik tasarımı, Raylı sistem mühendisliği, Trafik yönetimi, Rijit ve esnek üstyapı tasarımı, Bitümlü malzemeler"
+      },
+      {
+        "ad_soyad": "Sevinç Özgün",
+        "unvan": "Arş. Gör.",
+        "telefon": "(0342) 317 24 57",
+        "e_posta": "sevincozgun@gantep.edu.tr",
+        "ilgi_alani": "Mühendislik Temel Alanı, İnşaat Mühendisliği, Ulaşım Planlaması, Ulaşım ve Trafik, Ulaştırma Yapıları Mühendisliği",
+        "sektorel_isbirligi": "Akıllı ulaşım sistemleri (ITS), Trafik güvenliği ve kaza analizi, Şehir içi ulaşım modellemesi, Yol geometrik tasarımı, Raylı sistem mühendisliği, Otopark ve kavşak tasarımı"
+      }
+    ]
+  },
+  {
+    "bolum": "Fizik Mühendisliği / Optik ve Akustik Mühendisliği",
+    "akademik_kadro": [
+      {
+        "ad_soyad": "Okan Özer",
+        "unvan": "Prof. Dr.",
+        "telefon": "(0342) 317 22 18",
+        "e_posta": "ozer@gantep.edu.tr",
+        "ilgi_alani": "Fen Bilimleri ve Matematik Temel Alanı, Fizik, Nükleer Fizik, Atom, Molekül ve Lazer Fiziği, Matematiksel Fizik",
+        "sektorel_isbirligi": "Radrasyon Güvenliği ve Emniyet, Radrasyon ölçümü."
+      },
+      {
+        "ad_soyad": "Bülent Gönül",
+        "unvan": "Prof. Dr.",
+        "telefon": "(0342) 317 22 03",
+        "e_posta": "gonul@gantep.edu.tr",
+        "ilgi_alani": "Fen Bilimleri ve Matematik Temel Alanı, Fizik, Matematiksel Fizik, Nükleer Fizik, Yüksek Enerji ve Parçacık Fiziği",
+        "sektorel_isbirligi": "Belirtilmemiş"
+      },
+      {
+        "ad_soyad": "Mustafa Yılmaz",
+        "unvan": "Doç. Dr.",
+        "telefon": "(0342) 317 22 10",
+        "e_posta": "ayilmaz@gantep.edu.tr",
+        "ilgi_alani": "Fen Bilimleri ve Matematik Temel Alanı, Fizik, Nükleer Fizik, Hızlandırıcı Dedektör Fiziği, Astronomi, Astrofizik ve Uzay Bilimleri",
+        "sektorel_isbirligi": "Belirtilmemiş"
+      },
+      {
+        "ad_soyad": "Mehmet Koçak",
+        "unvan": "Dr. Öğr. Üyesi",
+        "telefon": "(0342) 317 22 34",
+        "e_posta": "kocak@gantep.edu.tr",
+        "ilgi_alani": "Fen Bilimleri ve Matematik Temel Alanı, Fizik, Nükleer Fizik",
+        "sektorel_isbirligi": "Nükleer enerji, radyasyon algılama ve ölçüm sistemleri"
+      },
+      {
+        "ad_soyad": "Ömer Faruk Bakkaloğlu",
+        "unvan": "Prof. Dr.",
+        "telefon": "(0342)317 22 11",
+        "e_posta": "bakkaloglu@gantep.edu.tr",
+        "ilgi_alani": "Fen Bilimleri ve Matematik Temel Alanı, Fizik, Yoğun Madde Fiziği, Malzeme Fiziği, Spektroskopi",
+        "sektorel_isbirligi": "Manyetizma, Malzemelerin Manyetik Özellikleri, Manyetik İnce Filmler, Yarıiletken İnce Filmler, Schottky Diyot."
+      },
+      {
+        "ad_soyad": "Beşire Gönül",
+        "unvan": "Prof. Dr.",
+        "telefon": "(0342) 317 22 14",
+        "e_posta": "bgonul@gantep.edu.tr",
+        "ilgi_alani": "Fen Bilimleri ve Matematik Temel Alanı, Fizik, Optoelektronik, Yoğun Madde Fiziği, Yarı İletkenler",
+        "sektorel_isbirligi": "III-V yarıiletkenler, Heteroyapılar, Bant aralığı mühendisliği, Quantum kuyu lazerleri."
+      },
+      {
+        "ad_soyad": "Hüseyin Toktamiş",
+        "unvan": "Prof. Dr.",
+        "telefon": "03423172212",
+        "e_posta": "toktamis@gantep.edu.tr",
+        "ilgi_alani": "Fen Bilimleri ve Matematik Temel Alanı, Fizik, Yoğun Madde Fiziği, Genel Fizik, Yarı İletkenler, Radyasyon Dozimetreleri",
+        "sektorel_isbirligi": "Radyasyon Dozimetreleri"
+      },
+      {
+        "ad_soyad": "Vural Emir Kafadar",
+        "unvan": "Prof. Dr.",
+        "telefon": "(0342) 317 22 42",
+        "e_posta": "kafadar@gantep.edu.tr",
+        "ilgi_alani": "Fen Bilimleri ve Matematik Temel Alanı, Fizik, Genel Fizik, Yoğun Madde Fiziği, Akustik ve Titreşimler, Radyasyon Dozimetreleri",
+        "sektorel_isbirligi": "Radyasyon Dozimetreleri, Gürültü Ölçümleri"
+      },
+      {
+        "ad_soyad": "Ahmet Necmeddin Yazıcı",
+        "unvan": "Prof. Dr.",
+        "telefon": "(0342) 317 22 44",
+        "e_posta": "yazici@gantep.edu.tr",
+        "ilgi_alani": "Mühendislik Temel Alanı, Elektrik-Elektronik ve Haberleşme Mühendisliği, Aydınlatma, Optik, Fotonik, Opto Elektronik",
+        "sektorel_isbirligi": "Belirtilmemiş"
+      },
+      {
+        "ad_soyad": "Metin Bedir",
+        "unvan": "Prof. Dr.",
+        "telefon": "(0342) 317 22 28",
+        "e_posta": "bedir@gantep.edu.tr",
+        "ilgi_alani": "Fen Bilimleri ve Matematik Temel Alanı, Fizik Malzeme Fiziği, Yoğun Madde Fiziği, Yarı İletkenler",
+        "sektorel_isbirligi": "Belirtilmemiş"
+      },
+      {
+        "ad_soyad": "Rabia Güler Yıldırım",
+        "unvan": "Doç. Dr.",
+        "telefon": "(0342) 317 22 04",
+        "e_posta": "ozkan@gantep.edu.tr",
+        "ilgi_alani": "Fen Bilimleri ve Matematik Temel Alanı, Fizik, Genel Fizik, Nükleer Fizik",
+        "sektorel_isbirligi": "Güneş Pilleri, Dozimetre."
+      },
+      {
+        "ad_soyad": "Serap Çelik",
+        "unvan": "Dr. Öğr. Üyesi",
+        "telefon": "(0342) 317 22 23",
+        "e_posta": "ssur@gantep.edu.tr",
+        "ilgi_alani": "Fen Bilimleri ve Matematik Temel Alanı, Fizik, Genel Fizik, Yarıiletkenler, Güneş Pili",
+        "sektorel_isbirligi": "Yarıiletkenler, Güneş Pili, İnce film"
+      },
+      {
+        "ad_soyad": "Ayda Beddall",
+        "unvan": "Prof. Dr.",
+        "telefon": "(0342) 317 22 02",
+        "e_posta": "beddall@gantep.edu.tr",
+        "ilgi_alani": "Fen Bilimleri ve Matematik Temel Alanı, Fizik, Yüksek Enerji ve Parçacık Fiziği",
+        "sektorel_isbirligi": "Simülasyon, veri Analizi, Madde, ışınım, hızlandırıcı, algıç, enerji."
+      },
+      {
+        "ad_soyad": "Ramazan Koç",
+        "unvan": "Prof. Dr.",
+        "telefon": "(0342) 317 22 09",
+        "e_posta": "koc@gantep.edu.tr",
+        "ilgi_alani": "Fen Bilimleri ve Matematik Temel Alanı, Fizik, Atom, Molekül ve Lazer Fiziği, Matematiksel Fizik, Malzeme Fiziği",
+        "sektorel_isbirligi": "Enerji Depolama Aluminyum Akü/pil."
+      },
+      {
+        "ad_soyad": "Hayriye Tütüncüler",
+        "unvan": "Prof. Dr.",
+        "telefon": "(0342) 317 22 13",
+        "e_posta": "tutunculer@gantep.edu.tr",
+        "ilgi_alani": "Fen Bilimleri ve Matematik Temel Alanı, Fizik, Atom, Molekül ve Lazer Fiziği, Matematiksel Fizik, Genel Fizik",
+        "sektorel_isbirligi": "Betavoltik piller, Güneş pilleri."
+      },
+      {
+        "ad_soyad": "Eser Olğar",
+        "unvan": "Prof. Dr.",
+        "telefon": "0 342 317 2224",
+        "e_posta": "olgar@gantep.edu.tr",
+        "ilgi_alani": "Fen Bilimleri ve Matematik Temel Alanı, Fizik, Akustik ve Titreşimler, Atom, Molekül ve Lazer Fiziği",
+        "sektorel_isbirligi": "Çevresel ve Endüstriyel Gürültü Ölçümleri, Mimarı Akustik Rapor ve Akustik Proje hazırlama, Bina Akustiği Ölçümleri, Gürültü Haritalama"
+      },
+      {
+        "ad_soyad": "Ahmet Bingül",
+        "unvan": "Prof. Dr.",
+        "telefon": "(0342) 317 22 31",
+        "e_posta": "bingul@gantep.edu.tr",
+        "ilgi_alani": "Fen Bilimleri ve Matematik Temel Alanı, Fizik, Yüksek Enerji ve Parçacık Fiziği, Hızlandırıcı Dedektör Fiziği, Optik, Fotonik, Fiber Optik",
+        "sektorel_isbirligi": "Optik Tasarım ve Simülasyon, veri Analizi."
+      }
+    ]
+  },
+  {
+    "bolum": "Tekstil Mühendisliği",
+    "akademik_kadro": [
+      {
+        "ad_soyad": "Mehmet Topalbekiroğlu",
+        "unvan": "Prof. Dr.",
+        "telefon": "+90342 317 27 36",
+        "e_posta": "tbekir@gantep.edu.tr",
+        "ilgi_alani": "Mühendislik Temel Alanı, Tekstil Bilimleri ve Mühendisliği, Tekstil Teknolojisi, Kumaş Teknolojisi, Nanoteknoloji",
+        "sektorel_isbirligi": "Tekstil Teknolojisi (İplik, Dokuma ve Halı), Nano Lif Teknolojisi, Tekstil Makineleri ve Tasarımı, Makina Tasarımı, Mekanizmalar, Sistem Dinamiği ve Kontrolü, ve Mekatronik"
+      },
+      {
+        "ad_soyad": "Züleyha Değirmenci",
+        "unvan": "Prof. Dr.",
+        "telefon": "+90342 317 27 10",
+        "e_posta": "degirmenci@gantep.edu.tr",
+        "ilgi_alani": "Mühendislik Temel Alanı, Tekstil Bilimleri ve Mühendisliği, Kumaş Teknolojisi, Tekstil Kalite Kontrolü, Tekstil Teknolojisi",
+        "sektorel_isbirligi": "Örme, İplik, Kalite Kontrol"
+      },
+      {
+        "ad_soyad": "Mehmet Erdem İnce",
+        "unvan": "Doç. Dr.",
+        "telefon": "+90342 317 27 30",
+        "e_posta": "eince@gantep.edu.tr",
+        "ilgi_alani": "Mühendislik Temel Alanı, Tekstil Bilimleri ve Mühendisliği, İplik Teknolojisi, Kumaş Teknolojisi, Tekstil Teknolojisi",
+        "sektorel_isbirligi": "İplik Üretimi, Kalite Kontrol, İstatistiksel Proses Kontrol, Kompozit Malzeme, Deneysel Tasarım ve Veri Analizi"
+      },
+      {
+        "ad_soyad": "Halil İbrahim İçoğlu",
+        "unvan": "Doç. Dr.",
+        "telefon": "+90342 317 27 13",
+        "e_posta": "icoglu@gantep.edu.tr",
+        "ilgi_alani": "Mühendislik Temel Alanı, Tekstil Bilimleri ve Mühendisliği, Nanoteknoloji, Tekstil Terbiyesi, Lif Teknolojisi",
+        "sektorel_isbirligi": "Nanolifler, Boyama ve bitim işlemleri, Doğal ve yapay lifler, Polimerik kompozitler, Renk ölçümü ve kalite kontrol işlemleri"
+      },
+      {
+        "ad_soyad": "Serap Gamze Serdar",
+        "unvan": "Arş. Gör. Dr.",
+        "telefon": "+90342 3172726",
+        "e_posta": "sgserdar@gantep.edu.tr",
+        "ilgi_alani": "Mühendislik Temel Alanı, Tekstil Bilimleri ve Mühendisliği, Tekstil Teknolojisi, Tekstil Tasarımı, Teknik Tekstiller",
+        "sektorel_isbirligi": "Tekstil Teknolojileri, Tasarım Dokuma desen Tasarım ve Analiz, Teknik Tekstiller"
+      },
+      {
+        "ad_soyad": "Bilal Yıldırım",
+        "unvan": "Arş. Gör.",
+        "telefon": "+90342 317 27 23",
+        "e_posta": "bilalyildirim@gantep.edu.tr",
+        "ilgi_alani": "Mühendislik Temel Alanı, Tekstil Bilimleri ve Mühendisliği, Tekstil Teknolojisi",
+        "sektorel_isbirligi": "Kompozit, Nanoteknoloji, Makine Mekaniği"
+      },
+      {
+        "ad_soyad": "Hatice Kübra Kaynak",
+        "unvan": "Prof. Dr.",
+        "telefon": "+9034 2317 27 09",
+        "e_posta": "tuluce@gantep.edu.tr",
+        "ilgi_alani": "Mühendislik Temel Alanı, Tekstil Bilimleri ve Mühendisliği, Kumaş Teknolojisi, Tekstil Kalite Kontrolü, Teknik Tekstiller",
+        "sektorel_isbirligi": "Teknik Tekstiller, Tekstil Kalite Kontrol, Dokuma Teknolojisi, İstatistiksel Kalite Kontrol, Sürdürülebilirlik"
+      },
+      {
+        "ad_soyad": "Cem Güneşoğlu",
+        "unvan": "Prof. Dr.",
+        "telefon": "+90342 3172716",
+        "e_posta": "gunesoglu@gantep.edu.tr",
+        "ilgi_alani": "Mühendislik Temel Alanı, Tekstil Bilimleri ve Mühendisliği, Tekstil Terbiyesi, Tekstil Bilimi, Tekstil Kalite Kontrolü",
+        "sektorel_isbirligi": "Sentetik Lif Üretimi, Tekstil Kimyasalları, Fonksiyonel Bitim İşlemleri, Teknik tekstiller"
+      },
+      {
+        "ad_soyad": "Halil İbrahim Çelik",
+        "unvan": "Prof. Dr.",
+        "telefon": "+90342 317 27 14",
+        "e_posta": "hcelik@gantep.edu.tr",
+        "ilgi_alani": "Mühendislik Temel Alanı, Tekstil Bilimleri ve Mühendisliği, Tekstil Teknolojisi, Tekstil Bilimi, Tekstil Kalite Kontrolü",
+        "sektorel_isbirligi": "Tekstil Teknolojisi, Tekstil Kalite Kontrol, Akıllı Tekstiller, Görüntü İşleme, Yapay Zeka"
+      },
+      {
+        "ad_soyad": "Hatice İbili",
+        "unvan": "Dr. Öğr. Üyesi",
+        "telefon": "+903423172708",
+        "e_posta": "haticeibili@gantep.edu.tr",
+        "ilgi_alani": "Mühendislik Temel Alanı, Tekstil Bilimleri ve Mühendisliği, Nanoteknoloji, Tekstil Bilimi",
+        "sektorel_isbirligi": "Nanoteknoloji, Tekstil Bitim İşlemleri, Tekstil Bilimleri"
+      },
+      {
+        "ad_soyad": "Ali Osman Han",
+        "unvan": "Arş. Gör.",
+        "telefon": "+9034 23172717",
+        "e_posta": "han@gantep.edu.tr",
+        "ilgi_alani": "Tekstil Teknolojileri, Verimlilik, Üretim",
+        "sektorel_isbirligi": "Tekstil Makineleri Teknolojileri, Doğal İplik Üretimi, Üretim Verimliliği ve Planlama, Process Kontrol"
+      }
+    ]
+  },
+  {
+    "bolum": "Endüstri Mühendisliği",
+    "akademik_kadro": [
+      {
+        "ad_soyad": "Serap ULUSAM SEÇKİNER",
+        "unvan": "Prof. Dr.",
+        "telefon": "(342) 3172613",
+        "e_posta": "seckiner@gantep.edu.tr",
+        "ilgi_alani": "Yöneylem Araştırması, Optimizasyon Enerji Optimizasyonu, Yenilenebilir Enerji, Ergonomi, İşgücü Planlama, İş Analizi ve Değerlendirmesi, Yapay Zeka, İş Güvenliği ve Sağlığı.",
+        "sektorel_isbirligi": "Bina ve Bölgesel Enerji Planlaması, Yenilenebilir Enerji, Karbon Ayak İzi, Makine Öğrenmesi ile Karar Destek, Üretim/Hizmet Sistemlerinde Modelleme, İşgücü Planlama, Verimlilik Analizleri"
+      },
+      {
+        "ad_soyad": "Eren Özceylan",
+        "unvan": "Prof. Dr.",
+        "telefon": "(0342) 317 26 18",
+        "e_posta": "eozceylan@gantep.edu.tr",
+        "ilgi_alani": "Tedarik Zinciri Yönetimi, Lojistik Yönetimi, Depo Yönetimi, Yalın Üretim, Dijital Dönüşüm, Üretken Yapay Zeka, Optimizasyon, Yer Seçimi.",
+        "sektorel_isbirligi": "Dijital Dönüşüm, Endüstri 4.0, Üretken Yapay Zeka, Akıllı Üretim, Yalın Üretim, Tedarik Zinciri, Lojistik, Veri Analitiği, Model Fabrika"
+      },
+      {
+        "ad_soyad": "Süleyman Mete",
+        "unvan": "Doç. Dr.",
+        "telefon": "03423172639",
+        "e_posta": "smete@gantep.edu.tr",
+        "ilgi_alani": "Mühendislik Temel Alanı , Endüstri Mühendisliği , Modelleme ve Optimizasyon , Yöneylem Araştırması , Çok Kriterli Karar Verme",
+        "sektorel_isbirligi": "Yalın üretim, Sürdürülebilirlik ve Yeşil Dönüşüm, Montaj/Demontaj Hatları, Üretim Planlama ve Lojistik, Dijital Dönüşüm, Tesis Tasarımı ve Planlama"
+      },
+      {
+        "ad_soyad": "Pınar Kocabey Çiftçi",
+        "unvan": "Dr. Öğr. Üyesi",
+        "telefon": "(0342) 317 26 11",
+        "e_posta": "pinar_kocabey@gantep.edu.tr",
+        "ilgi_alani": "Mühendislik Temel Alanı, Endüstri Mühendisliği, Çok Kriterli Karar Verme, Karar Bilimi, Sistem Mühendisliği",
+        "sektorel_isbirligi": "Sürdürülebilirlik, karbon ayak izi, yeşil dönüşüm, karar destek sistemleri"
+      },
+      {
+        "ad_soyad": "Seda Hezer",
+        "unvan": "Dr. Öğr. Üyesi",
+        "telefon": "(0342) 317 26 05",
+        "e_posta": "shezer@gantep.edu.tr",
+        "ilgi_alani": "Mühendislik Temel Alanı, Endüstri Mühendisliği, Montaj ve Demontaj Hatları Dengeleme Problemleri, Modelleme ve Optimizasyon, Yöneylem Araştırması",
+        "sektorel_isbirligi": "Montaj hatları, Demontaj hatları, Yalın Üretim"
+      },
+      {
+        "ad_soyad": "Yunus Eroğlu",
+        "unvan": "Dr. Öğr. Üyesi",
+        "telefon": "(0342) 317 26 14",
+        "e_posta": "eroglu@gantep.edu.tr",
+        "ilgi_alani": "Mühendislik Temel Alanı, Endüstri Mühendisliği, Yöneylem Araştırması, Yapay Zeka, Veri Madenciliği, Oyun Teorisi.",
+        "sektorel_isbirligi": "Mühendislik Temel Alanı, Endüstri Mühendisliği, Yöneylem Araştırması, Yapay Zeka, Veri Madenciliği, Oyun Teorisi."
+      },
+      {
+        "ad_soyad": "Zülal Kenger",
+        "unvan": "Dr. Öğr. Üyesi",
+        "telefon": "(0342) 317 26 12",
+        "e_posta": "zulalkenger@gantep.edu.tr",
+        "ilgi_alani": "Mühendislik Temel Alanı, Endüstri Mühendisliği, Tedarik Zinciri Yönetimi, Araç Rotalama Problemi, Modelleme ve Optimizasyon, Yöneylem Araştırması",
+        "sektorel_isbirligi": "Yalın üretim, Servis rotalama, Süreç analizi ve iyileştirme"
+      },
+      {
+        "ad_soyad": "Ömer Nedim Kenger",
+        "unvan": "Dr. Öğr. Üyesi",
+        "telefon": "(0342) 317 26 26",
+        "e_posta": "omerkenger@gantep.edu.tr",
+        "ilgi_alani": "Mühendislik Temel Alanı, Endüstri Mühendisliği, Tedarik Zinciri Yönetimi, Modelleme ve Optimizasyon, Yöneylem Araştırması, Yapay Zeka, Makine Öğrenmesi",
+        "sektorel_isbirligi": "Süreç Analizi ve İyileştirme, Satınalma Yönetimi, Maliyet Analizi, Üretim Planlama, ERP Sistemleri, Veri Analizi, İş Geliştirme, Tedarik Zinciri Yönetimi"
+      },
+      {
+        "ad_soyad": "Elif Selen Babüroğlu",
+        "unvan": "Arş. Gör.",
+        "telefon": "(0342) 317 26 36",
+        "e_posta": "esbuyuknacar@gantep.edu.tr",
+        "ilgi_alani": "Mühendislik Temel Alanı, Endüstri Mühendisliği, Veri Madenciliği, Dinamik ve Akışkan Veri.",
+        "sektorel_isbirligi": "Belirtilmemiş"
+      },
+      {
+        "ad_soyad": "Özge Var",
+        "unvan": "Arş. Gör.",
+        "telefon": "(0342) 317 26 34",
+        "e_posta": "ozgevar@gantep.edu.tr",
+        "ilgi_alani": "Mühendislik Temel Alanı, Endüstri Mühendisliği",
+        "sektorel_isbirligi": "Belirtilmemiş"
+      }
+    ]
+  },
+  {
+    "bolum": "Metalurji ve Malzeme Mühendisliği",
+    "akademik_kadro": [
+      {
+        "ad_soyad": "Derya Kapusuz Yavuz",
+        "unvan": "Doç. Dr.",
+        "telefon": "(0342) 360 12 00",
+        "e_posta": "dkapusuz@gantep.edu.tr",
+        "ilgi_alani": "Mühendislik Temel Alanı, Malzeme ve Metalurji Mühendisliği, Nanomalzemeler, Biyomalzemeler, Kompozit Malzemeler",
+        "sektorel_isbirligi": "Malzeme/süreç geliştirme, Seramik malzemeler, Kompozit, Analiz"
+      },
+      {
+        "ad_soyad": "Abdulaziz Kaya",
+        "unvan": "Doç. Dr.",
+        "telefon": "(0342) 317 39 03",
+        "e_posta": "akaya@gantep.edu.tr",
+        "ilgi_alani": "Fen Bilimleri ve Matematik Temel Alanı, Kimya, Polimer Bilimi, Fiziksel Kimya, Yüzey Kimyası",
+        "sektorel_isbirligi": "Çevre dostu boyar madde giderimi, Adsorban geliştirme, Polimer kompozitler, Fonksiyonel katkı maddeleri"
+      },
+      {
+        "ad_soyad": "Mikail Aslan",
+        "unvan": "Doç. Dr.",
+        "telefon": "(0342) 360 39 04",
+        "e_posta": "aslanm@gantep.edu.tr",
+        "ilgi_alani": "Fen Bilimleri ve Matematik Temel Alanı, Fizik Malzeme Fiziği, Nanoteknoloji, Atom, Molekül ve Lazer Fiziği",
+        "sektorel_isbirligi": "Toz metalurjisi, Mekanik alaşımlama, Metaller"
+      },
+      {
+        "ad_soyad": "Abdulcabbar Yavuz",
+        "unvan": "Doç. Dr.",
+        "telefon": "(0342) 360 12 00",
+        "e_posta": "ayavuz@gantep.edu.tr",
+        "ilgi_alani": "Mühendislik Temel Alanı, Malzeme ve Metalurji Mühendisliği, Malzeme Yüzey İşlemleri, Korozyon, Malzeme Üretim Teknolojileri",
+        "sektorel_isbirligi": "Metal, Kaplama, Kimya"
+      },
+      {
+        "ad_soyad": "Mustafa Güven Gök",
+        "unvan": "Doç. Dr.",
+        "telefon": "(0342) 360 39 31",
+        "e_posta": "mggok@gantep.edu.tr",
+        "ilgi_alani": "Mühendislik Temel Alanı, Malzeme ve Metalurji Mühendisliği, Malzeme Üretim Teknolojileri, Malzeme Yüzey İşlemleri, Toz Metalurjisi",
+        "sektorel_isbirligi": "Termal bariyer kaplamalar, Kaynak teknolojisi, Toz metalurjisi, Döküm teknolojisi"
+      },
+      {
+        "ad_soyad": "Burak Çeper",
+        "unvan": "Arş. Gör.",
+        "telefon": "(0342) 360 39 30",
+        "e_posta": "ceperburak@gantep.edu.tr",
+        "ilgi_alani": "Mühendislik Temel Alanı, Malzeme ve Metalurji Mühendisliği, Metalik Malzemeler, Malzeme Yüzey İşlemleri, Biyomalzemeler",
+        "sektorel_isbirligi": "Titanyum alaşımları, Eklemeli imalat, Isıl işlem, Karakterizasyon, Mekanik özellikler"
+      },
+      {
+        "ad_soyad": "Sefa Emre Sünbül",
+        "unvan": "Arş. Gör. Dr.",
+        "telefon": "(0342) 360 33 50",
+        "e_posta": "sunbulsefa@gantep.edu.tr",
+        "ilgi_alani": "Mühendislik Temel Alanı, Malzeme ve Metalurji Mühendisliği, Toz Metalurjisi, Malzeme Prosesi ve Mikroyapı Kontrolü, Alaşım Geliştirme",
+        "sektorel_isbirligi": "Alaşım geliştirme, Malzeme karakterizasyonu, Yüzey kaplama ve geliştirme, Enerji depolama"
+      }
+    ]
+  },
+  {
+    "bolum": "Bilgisayar Mühendisliği",
+    "akademik_kadro": [
+      {
+        "ad_soyad": "Bülent Haznedar",
+        "unvan": "Doç. Dr.",
+        "telefon": "(0342) 317 36 74",
+        "e_posta": "haznedar@gantep.edu.tr",
+        "ilgi_alani": "Mühendislik Temel Alanı, Bilgisayar Bilimleri ve Mühendisliği, Yapay Zeka, Makine Öğrenmesi, Bulanık Mantık",
+        "sektorel_isbirligi": "Yapay Zekâ, Makine Öğrenmesi, Derin Öğrenme, Zeki Optimizasyon Algoritmaları, Zaman Serisi Analizi ve Tahminleme, Büyük Veri Analitiği, Veri Madenciliği"
+      },
+      {
+        "ad_soyad": "Gözde Özsert Yiğit",
+        "unvan": "Dr. Öğr. Üyesi",
+        "telefon": "(0342) 317 36 44",
+        "e_posta": "gozsertyigit@gantep.edu.tr",
+        "ilgi_alani": "Mühendislik Temel Alanı, Bilgisayar Bilimleri ve Mühendisliği, Yapay Zekâ, Makine Öğrenmesi, Derin Öğrenme, Yazılım Mühendisliği",
+        "sektorel_isbirligi": "Yapay Zekâ, Derin Öğrenme, Makine Öğrenmesi, Büyük Veri"
+      },
+      {
+        "ad_soyad": "Tolga Ulaş Gürbüz",
+        "unvan": "Doç. Dr.",
+        "telefon": "(0342) 360 36 76",
+        "e_posta": "tugurbuz@gantep.edu.tr",
+        "ilgi_alani": "Mühendislik Temel Alanı, Elektrik-Elektronik ve Haberleşme Mühendisliği, Elektromanyetik, Mikrodalga ve Anten Teknolojileri",
+        "sektorel_isbirligi": "Elektromanyetik Alanlar, Mikrodalga Görüntüleme ve Karakterizasyon, Mikrodalga ve Anten Teknolojileri"
+      },
+      {
+        "ad_soyad": "İlkay Sibel Kervancı",
+        "unvan": "Dr. Öğr. Üyesi",
+        "telefon": "(0342) 317 17 22",
+        "e_posta": "skervanci@gantep.edu.tr",
+        "ilgi_alani": "Mühendislik Temel Alanı, Bilgisayar Bilimleri ve Mühendisliği Makine Öğrenmesi, Veri Tabanı, Yapay Zekâ",
+        "sektorel_isbirligi": "Yapay Zekâ, Derin Öğrenme, Makine Öğrenmesi, Tahmin, Öneri sistemleri, Blockchain"
+      },
+      {
+        "ad_soyad": "Levent Karacan",
+        "unvan": "Dr. Öğr. Üyesi",
+        "telefon": "(0342) 317 36 21",
+        "e_posta": "lkaracan@gantep.edu.tr",
+        "ilgi_alani": "Mühendislik Temel Alanı, Bilgisayar Bilimleri ve Mühendisliği, Görüntü İşleme, Makine Öğrenmesi, Yapay Zekâ",
+        "sektorel_isbirligi": "Bilgisayarla Görme, Makine Öğrenmesi, Yapay Zekâ, Görüntü İşleme, Bilgisayar Grafikleri"
+      },
+      {
+        "ad_soyad": "Mehmet Merkepçi",
+        "unvan": "Dr. Öğr. Üyesi",
+        "telefon": "(0342) 317 36 66",
+        "e_posta": "mmerkepci@gantep.edu.tr",
+        "ilgi_alani": "Mühendislik Temel Alanı, Elektrik-Elektronik Mühendisliği, Elektronik, Biyomedikal",
+        "sektorel_isbirligi": "Biyomedikal, makine öğrenmesi, tekstil uygulamaları, görüntü işleme, elektronik."
+      }
+    ]
+  }
+]
